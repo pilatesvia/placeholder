@@ -3,13 +3,13 @@ name: placeholder-images
 description: Use whenever a page, mockup, prototype, component, email or document needs a placeholder image (photos, avatars, product cards, hero banners, thumbnails, social previews) instead of inventing one or linking a random image service.
 ---
 
-# Placeholder images (Refine Digital Open Placeholder)
+# Placeholder images (Pilates Via Open Placeholder)
 
-Refine Digital maintains its own fork of Open Placeholder in `refinedigital/placeholder`. Use it for every placeholder image, and refine the service in that repository when it can't do what a design needs.
+Pilates Via maintains its own fork of Open Placeholder in `pilatesvia/placeholder`. Use it for every placeholder image, and refine the service in that repository when it can't do what a design needs.
 
 ## Where it runs
 
-- **Base URL:** `https://openplaceholder.com` (the upstream instance) until Refine Digital deploys its own. When it does, replace the base URL here and in the projects that use it; the paths and parameters stay the same.
+- **Base URL:** `https://openplaceholder.com` (the upstream instance) until Pilates Via deploys its own. When it does, replace the base URL here and in the projects that use it; the paths and parameters stay the same.
 - A project's own stored placeholders come first when one fits the size, so pages keep working offline. In the Pilates Via Untitled UI library that's `v8/public/untitledui/placeholders/placeholder-<width>x<height>.svg`.
 
 ## URLs

@@ -74,4 +74,4 @@ When updating the homepage:
 3. The app fetches fresh GitHub stats on each request
 ## Skills
 
-`skills/placeholder-images/SKILL.md` is Refine Digital's agent skill for using this service. Keep it in step with the service: when you add or change a URL form or query parameter, update the skill's tables in the same pull request.
+`skills/placeholder-images/SKILL.md` is Pilates Via's agent skill for using this service. Keep it in step with the service: when you add or change a URL form or query parameter, update the skill's tables in the same pull request.
